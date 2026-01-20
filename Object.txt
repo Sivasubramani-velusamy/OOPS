@@ -1,0 +1,18 @@
+
+OBJECT >> we need to understand that every object knows something and does something
+
+For example lets take pen
+object pen ::: knows something means properties like color, brand , shape, price 
+does something means write, scrible, sign, etc..
+
+
+So from this we know that every object has behavior and property.
+
+in java who create object , so class file will have object but it will be created by jvm..
+
+now we create a class file which is the blue-print, then jvm create object when the class file is compiled.
+
+java code is converted into byte code which is runnable in any system .
+java code to byte code to machine code..
+ that's why java is a platform independent lang.,
+ 

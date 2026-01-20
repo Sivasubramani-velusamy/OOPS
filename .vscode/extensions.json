@@ -1,0 +1,8 @@
+{
+    "recommendations": [
+        "vscjava.vscode-java-debug",
+        "redhat.java",
+        "vscjava.vscode-java-pack",
+        "pleiades.java-extension-pack-jdk"
+    ]
+}
