@@ -12,7 +12,7 @@ class Mobile{
 	public static void show1(Mobile obj)
 	{
 //		System.out.println("in static method");
-		System.out.println(obj.brand+" : "+ obj.price +" : "+obj.name);
+		System.out.println(obj.brand+" : "+ obj.price +" : "+Mobile.name);
 	}
 }
 
@@ -29,10 +29,10 @@ public class StaticMethod {
 		obj2.brand="Samsung";
 		obj2.price=1700;
 		//obj2.name="SmartPhone";
-		Mobile.name="SmartPhone";
+		//Mobile.name="SmartPhone";
 		
 		//obj1.name="Phone";
-		Mobile.name="SmartPhone";
+		//Mobile.name="SmartPhone";
 		
 		obj1.show();
 		obj2.show();

@@ -16,6 +16,7 @@ class Calculator {
 
     // 2. add() with three int parameters
     
+    @SuppressWarnings("unused")
     int add(int a, int b, int c) {
         return a + b + c;
     }
@@ -26,9 +27,12 @@ class Calculator {
     }
 
     // 4. add() with different order of parameters
+    @SuppressWarnings("unused")
     double add(int a, double b) {
         return a + b;
     }
+
+
     int add(int...a){
         int sum=0;
         for( int i:a){

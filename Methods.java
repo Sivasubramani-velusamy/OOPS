@@ -50,12 +50,14 @@ class Calculator{
 
     // 2. Without return type & with parameters
    
+    @SuppressWarnings("unused")
     void subtract(int x, int y) {
         int result = x - y;
         System.out.println("Subtraction = " + result);
     }
 
     // 3. With return type & without parameters
+    @SuppressWarnings("unused")
     int multiply() {
         int result = a * b;
         return result;
